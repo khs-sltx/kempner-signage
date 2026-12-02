@@ -11,9 +11,93 @@ const messageInput = $('#messageInput');
 const previewHeadline = $('#previewHeadline');
 const previewMessage = $('#previewMessage');
 const canvaInput = $('#canvaInput');
+const slideshowVideo = $('#slideshowVideo');
+const canvaFrame = $('#canvaFrame');
 const playerOnly = new URLSearchParams(window.location.search).get('player') === '1';
+const TZ = 'America/Chicago';
 let activeCanvaUrl = '';
 let toastTimer;
+let canvaTimer;
+let liveData = {};
+
+// Official KHS 2026-27 bell schedule. Which one applies comes from data.json (Notion Academic Calendar).
+const BELLS = {
+  Regular: [['1st period', '7:30', '8:22'], ['2nd period', '8:27', '9:19'], ['3rd period', '9:24', '10:16'], ['4th period', '10:21', '11:21'], ['A lunch', '11:21', '11:51'], ['5th period', '11:56', '12:56'], ['6th period', '13:01', '13:53'], ['7th period', '13:58', '14:50']],
+  Enrichment: [['1st period', '7:30', '8:18'], ['2nd period', '8:23', '9:11'], ['3rd period', '9:16', '10:04'], ['Advisory', '10:09', '10:53'], ['4th period', '10:58', '11:46'], ['A lunch', '11:46', '12:16'], ['5th period', '12:21', '13:06'], ['6th period', '13:11', '13:58'], ['7th period', '14:03', '14:50']],
+  Activity: [['1st period', '7:30', '8:20'], ['2nd period', '8:25', '9:15'], ['3rd period', '9:20', '10:10'], ['4th period', '10:15', '11:05'], ['A lunch', '11:05', '11:35'], ['5th period', '11:40', '12:30'], ['6th period', '12:35', '13:25'], ['7th period', '13:30', '14:20'], ['Activity', '14:25', '14:50']]
+};
+const toMinutes = hm => { const [h, m] = hm.split(':'); return h * 60 + +m; };
+const to12h = hm => { const [h, m] = hm.split(':'); return `${(h % 12) || 12}:${m}`; };
+
+function centralNow() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', weekday: 'short' })
+    .formatToParts(new Date()).map(part => [part.type, part.value]));
+  return { date: `${p.year}-${p.month}-${p.day}`, minutes: p.hour * 60 + +p.minute, weekday: p.weekday };
+}
+
+function todaysSchedule(now) {
+  const day = liveData.schedules?.[now.date];
+  if (day?.noSchool) return null;
+  if (BELLS[day?.schedule]) return day.schedule;
+  // Blank or unknown schedule in Notion: fall back to the usual weekday pattern.
+  if (now.weekday === 'Sat' || now.weekday === 'Sun') return null;
+  return now.weekday === 'Wed' || now.weekday === 'Thu' ? 'Enrichment' : 'Regular';
+}
+
+function updateBell() {
+  const now = centralNow();
+  const name = todaysSchedule(now);
+  const blocks = name ? BELLS[name] : [];
+  const current = blocks.find(([, start, end]) => now.minutes >= toMinutes(start) && now.minutes < toMinutes(end));
+  const next = blocks.find(([, start]) => now.minutes < toMinutes(start));
+  let label = name ? `${name} schedule` : 'Today', title = 'No school today', verb = '', time = '';
+  if (current) [label, title, verb, time] = [`${label} • Now`, current[0], 'Ends', to12h(current[2])];
+  else if (next) [label, title, verb, time] = [`${label} • Up next`, next[0], 'Begins', to12h(next[1])];
+  else if (name) title = 'School’s out';
+  $('#bellLabel').textContent = label;
+  $('#bellName').textContent = title;
+  $('#bellVerb').textContent = verb;
+  $('#bellTime').textContent = time;
+  $('#bellRow').hidden = !time;
+}
+
+function eventWhen(event) {
+  const start = new Date(event.allDay ? `${event.start}T12:00:00` : event.start);
+  const day = event.start.slice(0, 10) === centralNow().date ? 'Today' : start.toLocaleDateString('en-US', { timeZone: TZ, weekday: 'short', month: 'short', day: 'numeric' });
+  const time = event.allDay ? 'All day' : start.toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }).replace(':00', '').replace('AM', 'a.m.').replace('PM', 'p.m.');
+  return `${day} • ${time}`;
+}
+
+function updateEvents() {
+  const now = Date.now();
+  const upcoming = (liveData.events || []).filter(event => new Date(event.allDay ? `${event.end}T00:00:00` : event.end) > now);
+  const list = $('#eventList');
+  list.replaceChildren(...upcoming.slice(0, 3).map(event => {
+    const item = document.createElement('li');
+    const title = document.createElement('strong');
+    const meta = document.createElement('p');
+    title.textContent = event.title;
+    meta.textContent = [eventWhen(event), event.location].filter(Boolean).join(' • ');
+    item.append(title, meta);
+    return item;
+  }));
+  if (!upcoming.length) list.innerHTML = '<li><strong>No upcoming events</strong></li>';
+  const week = upcoming.filter(event => new Date(event.start) - now < 7 * 864e5);
+  $('#tickerText').textContent = week.length
+    ? week.map(event => `${eventWhen(event)}: ${event.title}`).join('\u2003/\u2003')
+    : 'Go Cougars!';
+}
+
+async function loadData() {
+  try {
+    const response = await fetch(`data.json?t=${Date.now()}`);
+    if (response.ok) liveData = await response.json();
+  } catch (error) {
+    console.warn('Live data unavailable; keeping the last copy.', error);
+  }
+  updateBell();
+  updateEvents();
+}
 
 function showToast(message) {
   const toast = $('#toast');
@@ -30,8 +114,7 @@ function updateClock() {
   const time = now.toLocaleTimeString('en-US', { timeZone, hour: 'numeric', minute: '2-digit' });
   $('#screenDate').textContent = date;
   $('#screenClock').textContent = time;
-  $('#overlayDate').textContent = date;
-  $('#overlayClock').textContent = time;
+  updateBell();
 }
 
 function markUnsaved() {
@@ -55,6 +138,7 @@ function readSettings() {
     color: $('.swatch.active')?.dataset.color || '#7f2529',
     motion: $('#motionToggle').checked,
     contrast: $('#contrastToggle').checked,
+    duration: Number($('#durationSelect').value),
     canva: activeCanvaUrl
   };
 }
@@ -86,9 +170,10 @@ function applySettings(settings) {
   for (const key of ['date', 'time', 'ticker', 'motion', 'contrast']) {
     if (typeof settings[key] === 'boolean') $(`#${key}Toggle`).checked = settings[key];
   }
+  if ($$('#durationSelect option').some(option => Number(option.value) === settings.duration)) $('#durationSelect').value = String(settings.duration);
   updateVisibility();
   updateStyle();
-  if (typeof settings.canva === 'string' && normalizeCanvaUrl(settings.canva)) {
+  if (typeof settings.canva === 'string' && getSlideshowMedia(settings.canva)) {
     canvaInput.value = settings.canva;
     connectCanva(false);
   }
@@ -107,10 +192,7 @@ function setColor(color) {
 
 function updateVisibility() {
   $('#screenDate').style.display = $('#dateToggle').checked ? '' : 'none';
-  $('#overlayDate').style.display = $('#dateToggle').checked ? '' : 'none';
   $('#screenClock').style.display = $('#timeToggle').checked ? '' : 'none';
-  $('#overlayClock').style.display = $('#timeToggle').checked ? '' : 'none';
-  $('.overlay-time').hidden = !$('#dateToggle').checked && !$('#timeToggle').checked;
   $('#ticker').style.display = $('#tickerToggle').checked ? '' : 'none';
 }
 
@@ -121,45 +203,103 @@ function normalizeCanvaUrl(value) {
     const canvaSite = url.hostname.endsWith('.my.canva.site');
     if (url.protocol !== 'https:' || url.username || url.password || (!canvaHost && !canvaSite)) return null;
     if (canvaSite) return url.toString();
-    url.searchParams.set('embed', '1');
-    url.searchParams.set('autoplay', '1');
-    url.searchParams.set('loop', '1');
+    url.search = '?embed';
+    url.hash = '';
     return url.toString();
   } catch {
     return null;
   }
 }
 
+function getSlideshowMedia(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== 'https:' || url.username || url.password) return null;
+    if (/\.mp4$/i.test(url.pathname)) return { kind: 'video', url: url.href };
+    const embedUrl = normalizeCanvaUrl(value);
+    return embedUrl ? { kind: 'embed', url: embedUrl } : null;
+  } catch {
+    return null;
+  }
+}
+
+// Canva's view embed has no autoplay, but it follows #<page> in its URL without reloading,
+// so we step pages ourselves. The slide count comes from data.json (read by the GitHub Action).
+function startCanvaCycle(embedUrl) {
+  clearInterval(canvaTimer);
+  const path = new URL(embedUrl).pathname;
+  let page = 1;
+  let src = embedUrl;
+  canvaTimer = setInterval(() => {
+    const pages = liveData.canva && new URL(liveData.canva.url).pathname === path ? liveData.canva.pages : 0;
+    if (!pages) return;
+    page = page % pages + 1;
+    // Reload at the start of each loop so admin edits in Canva show up.
+    if (page === 1) src = `${embedUrl}&r=${Date.now()}`;
+    canvaFrame.src = `${src}#${page}`;
+  }, Number($('#durationSelect').value) * 1000);
+}
+
+function clearSlideshow() {
+  canvaTimer = clearInterval(canvaTimer);
+  slideshowVideo.pause();
+  slideshowVideo.removeAttribute('src');
+  slideshowVideo.load();
+  slideshowVideo.hidden = true;
+  canvaFrame.removeAttribute('src');
+  canvaFrame.hidden = true;
+}
+
 function connectCanva(announce = true) {
-  const embedUrl = normalizeCanvaUrl(canvaInput.value.trim());
-  if (!embedUrl) {
-    showToast('Paste a public canva.com presentation link.');
+  const media = getSlideshowMedia(canvaInput.value.trim());
+  if (!media) {
+    showToast('Paste a Canva presentation link or a direct HTTPS MP4 link.');
     canvaInput.focus();
     return;
   }
-  $('#canvaFrame').src = embedUrl;
+  clearSlideshow();
   activeCanvaUrl = canvaInput.value.trim();
   $('#canvaLayer').hidden = false;
-  $('#canvaOverlay').hidden = false;
   $('#embedState').hidden = false;
   displayScreen.classList.add('canva-active');
+  if (media.kind === 'video') {
+    slideshowVideo.hidden = false;
+    slideshowVideo.muted = true;
+    slideshowVideo.src = media.url;
+    slideshowVideo.play().catch(error => {
+      if (error.name === 'NotAllowedError' && slideshowVideo.src === media.url) {
+        $('#mediaStatus').textContent = 'Autoplay blocked by this browser';
+      }
+    });
+  } else {
+    canvaFrame.hidden = false;
+    canvaFrame.src = `${media.url}#1`;
+    startCanvaCycle(media.url);
+  }
+  $('#mediaStatus').textContent = media.kind === 'video' ? 'Looping MP4 added' : 'Canva presentation added';
   if (announce) {
     markUnsaved();
-    showToast('Canva slideshow added to this layout.');
+    showToast('Slideshow added to this layout.');
   }
 }
 
 function removeCanva() {
   canvaInput.value = '';
   activeCanvaUrl = '';
-  $('#canvaFrame').src = 'about:blank';
+  clearSlideshow();
   $('#canvaLayer').hidden = true;
-  $('#canvaOverlay').hidden = true;
   $('#embedState').hidden = true;
   displayScreen.classList.remove('canva-active');
   markUnsaved();
   showToast('Canva slideshow removed.');
 }
+
+slideshowVideo.addEventListener('error', () => {
+  if (!slideshowVideo.hasAttribute('src')) return;
+  $('#mediaStatus').textContent = 'MP4 could not load';
+  $('#canvaLayer').hidden = true;
+  displayScreen.classList.remove('canva-active');
+});
 
 function openPlayer() {
   playerMount.appendChild(displayScreen);
@@ -212,6 +352,10 @@ for (const id of ['motionToggle', 'contrastToggle']) {
     markUnsaved();
   });
 }
+$('#durationSelect').addEventListener('change', () => {
+  if (canvaTimer) startCanvaCycle(getSlideshowMedia(activeCanvaUrl).url);
+  markUnsaved();
+});
 $('#applyCanva').addEventListener('click', () => connectCanva(true));
 $('#removeCanva').addEventListener('click', removeCanva);
 canvaInput.addEventListener('keydown', event => { if (event.key === 'Enter') connectCanva(true); });
@@ -269,6 +413,8 @@ $('.dialog-done').addEventListener('click', () => dialog.close());
 
 updateClock();
 setInterval(updateClock, 15000);
+loadData();
+setInterval(loadData, 5 * 60 * 1000);
 updateStyle();
 if (playerOnly) {
   openPlayer();
@@ -276,5 +422,7 @@ if (playerOnly) {
   $('#closePlayer').hidden = true;
   document.body.classList.add('player-only');
   document.title = 'Kempner High School Display';
+  // Pick up new site deploys on unattended players; settings live in the URL hash, so nothing is lost.
+  setTimeout(() => location.reload(), 6 * 60 * 60 * 1000);
 }
 restoreSettings();

@@ -122,15 +122,14 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 .layout-bulletin .hero-message h2 { font-size: clamp(24px, 4.7cqw, 58px); }
 .layout-bulletin .info-stack { grid-template-columns: 1fr; padding-left: 8%; }
 
-.canva-layer { position: absolute; inset: 0; background: #161616; z-index: 10; }
-.canva-layer iframe { width: 100%; height: 100%; border: 0; }
-.canva-overlay { position: absolute; inset: 0; z-index: 12; pointer-events: none; }
-.overlay-brand { position: absolute; top: 3.3%; left: 3.3%; padding: 1.2% 1.5%; width: 25%; background: rgba(76,20,23,.88); border-radius: .7cqw; backdrop-filter: blur(12px); }
-.overlay-brand img { width: 100%; display: block; }
-.overlay-time { position: absolute; top: 3.3%; right: 3.3%; display: grid; text-align: right; padding: 1.2% 1.5%; min-width: 18%; background: rgba(18,18,18,.72); border-radius: .7cqw; backdrop-filter: blur(12px); }
-.overlay-time span { font-size: clamp(7px, 1cqw, 12px); color: rgba(255,255,255,.72); }
-.overlay-time strong { font-size: clamp(10px, 1.9cqw, 23px); }
-.canva-active .display-grid { visibility: hidden; }
+.canva-layer { grid-column: 1; grid-row: 2; min-height: 0; margin: 2.2% 1.5% 2.2% 3.4%; border-radius: 1.2cqw; overflow: hidden; background: #161616; z-index: 2; }
+.canva-layer iframe { width: 100%; height: 100%; border: 0; pointer-events: none; }
+.canva-layer video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.canva-active .hero-message, .canva-active .visual-accent { display: none; }
+.event-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9cqw; }
+.event-list li { margin-top: 5%; }
+.event-list strong { font-size: clamp(10px, 1.55cqw, 19px); margin-top: 0; }
+.event-list p { margin: 2% 0 0; }
 .preview-footer { margin-top: 16px; display: flex; align-items: center; gap: 18px; color: #837d79; font-size: 12px; }
 .preview-footer span { display: flex; align-items: center; gap: 7px; }
 .preview-footer span:nth-child(2) { margin-left: auto; }

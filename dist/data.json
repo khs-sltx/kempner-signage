@@ -1,0 +1,274 @@
+{
+ "events": [
+  {
+   "title": "Girls Soccer Tryouts",
+   "location": "Football Field/Track",
+   "start": "2026-12-02T05:15:00-06:00",
+   "end": "2026-12-02T07:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Girls Soccer Tryouts",
+   "location": "Football field/Track",
+   "start": "2026-12-02T15:00:00-06:00",
+   "end": "2026-12-02T17:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Boys Soccer Tryouts",
+   "location": "KHS",
+   "start": "2026-12-02T15:00:00-06:00",
+   "end": "2026-12-02T17:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Baseball Parent Meeting",
+   "location": "commons",
+   "start": "2026-12-02T18:00:00-06:00",
+   "end": "2026-12-02T20:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Varsity Boys Basketball @ Carlisle-Krugar Classic",
+   "location": "Clear Lake",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "allDay": true
+  },
+  {
+   "title": "Boys Basketball Sophomore FBISD Tourney",
+   "location": "George Bush High School. (6707 FM-1464, Richmond, TX 77407, United States)",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "allDay": true
+  },
+  {
+   "title": "Freshman B Boys Basketball FBISD Tourney",
+   "location": "TBA",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "allDay": true
+  },
+  {
+   "title": "NHS Member Meeting",
+   "location": "auditorium",
+   "start": "2026-12-03T07:00:00-06:00",
+   "end": "2026-12-03T07:20:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "SLMS Band Winter Concert",
+   "location": "auditorium",
+   "start": "2026-12-03T17:00:00-06:00",
+   "end": "2026-12-03T19:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Boy's/Girls Varsity Swimming vs Galveston Ball HS",
+   "location": "Don Cook Natatorium (16255 Lexington Blvd, Sugar Land, TX 77479, United States)",
+   "start": "2026-12-03T17:00:00-06:00",
+   "end": "2026-12-03T19:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball vs Crawford HS",
+   "location": "KHS",
+   "start": "2026-12-04T17:00:00-06:00",
+   "end": "2026-12-04T20:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "SAT Testing",
+   "location": "200 wing",
+   "start": "2026-12-05T07:30:00-06:00",
+   "end": "2026-12-05T13:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Girls Soccer Parent Meeting",
+   "location": "Room 812; Room 803",
+   "start": "2026-12-07T18:00:00-06:00",
+   "end": "2026-12-07T19:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Choir Winter Concert",
+   "location": "",
+   "start": "2026-12-08",
+   "end": "2026-12-09",
+   "allDay": true
+  },
+  {
+   "title": "HOSA State Testing",
+   "location": "814",
+   "start": "2026-12-08T15:00:00-06:00",
+   "end": "2026-12-08T16:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/Freshman B/JV Boys Basketball vs Terry",
+   "location": "KHS; Competition Gym; auxiliary gym",
+   "start": "2026-12-08T16:00:00-06:00",
+   "end": "2026-12-08T19:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball @ Terry",
+   "location": "B F Terry High School (5500 Avenue N, Rosenberg, TX 77471, United States)",
+   "start": "2026-12-08T17:00:00-06:00",
+   "end": "2026-12-08T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Choir Winter Concert",
+   "location": "auditorium",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T18:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KPTO Meeting",
+   "location": "library",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T19:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KHS Sleigh Distribution Day",
+   "location": "Commons ; cafeteria",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T16:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Engineering Competition (Bird)",
+   "location": "800 wing",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T17:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "TMEA Area Auditions Choir",
+   "location": "",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "allDay": true
+  },
+  {
+   "title": "Boys/Girls Varsity Swimming @ Travis",
+   "location": "Aquatic Practice Facility",
+   "start": "2026-12-10T17:00:00-06:00",
+   "end": "2026-12-10T19:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Winter Orchestra Concert",
+   "location": "auditorium; Common/Cafeteria",
+   "start": "2026-12-10T18:30:00-06:00",
+   "end": "2026-12-10T20:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "A Christmas Carol",
+   "location": "Black Box",
+   "start": "2026-12-10T19:00:00-06:00",
+   "end": "2026-12-10T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Men's Fest with SLMS caroling Choir",
+   "location": "",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "allDay": true
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball @ Freeman HS",
+   "location": "Freeman High School (7800 Katy Hockley Rd #66, Katy, TX 77493, United States)",
+   "start": "2026-12-11T16:00:00-06:00",
+   "end": "2026-12-11T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball vs Freeman HS",
+   "location": "KHS",
+   "start": "2026-12-11T17:00:00-06:00",
+   "end": "2026-12-11T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV/Varsity Girls Soccer Scrimmage @ Splendora HS",
+   "location": "Splendora High School (23747 FM-2090, Splendora, TX 77372, United States)",
+   "start": "2026-12-11T17:30:00-06:00",
+   "end": "2026-12-11T19:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "A Christmas Carol",
+   "location": "Black Box",
+   "start": "2026-12-11T19:00:00-06:00",
+   "end": "2026-12-11T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Brigade Lock-In",
+   "location": "auxiliary gym; Dance Room 713",
+   "start": "2026-12-12T18:00:00-06:00",
+   "end": "2026-12-12T23:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Christmas Carol Concert",
+   "location": "Black Box",
+   "start": "2026-12-12T19:00:00-06:00",
+   "end": "2026-12-12T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Brigade Lock in",
+   "location": "auxiliary gym; Dance Room 713",
+   "start": "2026-12-13T00:00:00-06:00",
+   "end": "2026-12-13T08:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
+   "location": "auxiliary gym; Competition Gym",
+   "start": "2026-12-15T16:30:00-06:00",
+   "end": "2026-12-15T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
+   "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
+   "start": "2026-12-15T16:30:00-06:00",
+   "end": "2026-12-15T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball @ LCISD HS",
+   "location": "Lamar Consolidated High School (4606 Mustang Ave, Rosenberg, TX 77471, United States)",
+   "start": "2026-12-15T17:00:00-06:00",
+   "end": "2026-12-15T20:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV/V Girls Soccer vs Stafford",
+   "location": "Football field",
+   "start": "2026-12-15T17:30:00-06:00",
+   "end": "2026-12-15T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Band Concert",
+   "location": "auditorium",
+   "start": "2026-12-15T19:00:00-06:00",
+   "end": "2026-12-15T21:00:00-06:00",
+   "allDay": false
+  }
+ ],
+ "canva": {
+  "url": "https://www.canva.com/design/DAHS2Ddi4H8/COqdlnsnFmRc9v7-c8-GTw/view",
+  "pages": 32
+ }
+}

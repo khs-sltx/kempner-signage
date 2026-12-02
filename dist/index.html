@@ -98,9 +98,6 @@
 
         <div class="preview-wrap">
           <div class="display-screen layout-spotlight" id="displayScreen">
-            <div class="canva-layer" id="canvaLayer" hidden>
-              <iframe id="canvaFrame" title="Canva presentation" allow="autoplay; fullscreen" loading="lazy"></iframe>
-            </div>
             <div class="display-grid" id="displayGrid">
               <header class="display-header">
                 <img src="assets/kempner-horizontal.png" alt="Kempner High School">
@@ -109,6 +106,11 @@
                   <strong id="screenClock">10:42 AM</strong>
                 </div>
               </header>
+
+              <div class="canva-layer" id="canvaLayer" hidden>
+                <iframe id="canvaFrame" title="Canva presentation" allow="autoplay; fullscreen"></iframe>
+                <video id="slideshowVideo" aria-label="Slideshow video" muted autoplay loop playsinline hidden></video>
+              </div>
 
               <section class="hero-message">
                 <span class="screen-kicker">Today at Kempner</span>
@@ -122,14 +124,13 @@
 
               <aside class="info-stack">
                 <article class="info-card next-card">
-                  <span class="card-label">Up next</span>
-                  <strong>4th period</strong>
-                  <div class="bell-time"><span>Begins</span><b>10:49</b></div>
+                  <span class="card-label" id="bellLabel">Bell schedule</span>
+                  <strong id="bellName">Loading…</strong>
+                  <div class="bell-time" id="bellRow"><span id="bellVerb"></span><b id="bellTime"></b></div>
                 </article>
                 <article class="info-card event-card">
                   <span class="card-label">On campus</span>
-                  <strong>Senior panoramic photo</strong>
-                  <p>Friday • 9:15 a.m. • Competition Gym</p>
+                  <ul class="event-list" id="eventList"><li><strong>Loading events…</strong></li></ul>
                 </article>
               </aside>
 
@@ -141,12 +142,8 @@
 
               <footer class="ticker" id="ticker">
                 <span class="ticker-label">Kempner now</span>
-                <div class="ticker-track"><span>Student Council applications close Friday &nbsp;•&nbsp; Girls basketball vs. Austin tonight at 7 &nbsp;•&nbsp; Library makerspace is open during all lunches</span></div>
+                <div class="ticker-track"><span id="tickerText">Loading this week’s events…</span></div>
               </footer>
-            </div>
-            <div class="canva-overlay" id="canvaOverlay" hidden>
-              <div class="overlay-brand"><img src="assets/kempner-horizontal.png" alt="Kempner High School"></div>
-              <div class="overlay-time"><span id="overlayDate"></span><strong id="overlayClock"></strong></div>
             </div>
           </div>
         </div>
@@ -188,14 +185,14 @@
               <div class="canva-title"><span class="canva-mark">C</span><h2>Canva slideshow</h2></div>
               <span class="new-chip">Embed</span>
             </div>
-            <p class="help-text">Paste a public Canva presentation or published website link. The player requests autoplay and loops when Canva allows it.</p>
-            <label class="field-label" for="canvaInput">Public Canva URL</label>
+            <p class="help-text">Paste the Canva presentation’s public view link. The player steps through the live deck on its own (set the pace under Timing), so Canva edits appear without exporting. A direct HTTPS MP4 link also works.</p>
+            <label class="field-label" for="canvaInput">Canva or MP4 link</label>
             <div class="input-action">
               <input class="text-input" id="canvaInput" type="url" placeholder="https://www.canva.com/design/.../view">
               <button type="button" id="applyCanva">Add</button>
             </div>
             <div class="embed-state" id="embedState" hidden>
-              <span><i></i> Canva slideshow connected</span>
+              <span><i></i> <span id="mediaStatus">Slideshow added</span></span>
               <button type="button" id="removeCanva">Remove</button>
             </div>
           </section>
@@ -228,7 +225,7 @@
           <section class="control-section">
             <div class="section-title"><h2>Playback</h2></div>
             <label class="field-label" for="durationSelect">Slide duration</label>
-            <select class="text-input select-input" id="durationSelect"><option>8 seconds</option><option selected>12 seconds</option><option>20 seconds</option><option>30 seconds</option></select>
+            <select class="text-input select-input" id="durationSelect"><option value="8">8 seconds</option><option value="12" selected>12 seconds</option><option value="20">20 seconds</option><option value="30">30 seconds</option></select>
             <label class="field-label" for="scheduleSelect">Display schedule</label>
             <select class="text-input select-input" id="scheduleSelect"><option selected>School days • 6:30 a.m.–5 p.m.</option><option>Always on</option><option>Custom schedule</option></select>
           </section>
