@@ -86,6 +86,8 @@ function updateEvents() {
   $('#tickerText').textContent = week.length
     ? week.map(event => `${eventWhen(event)}: ${event.title}`).join('\u2003/\u2003')
     : 'Go Cougars!';
+  // Constant reading speed: about 6 characters per second, plus time to cross the screen.
+  $('#tickerText').style.animationDuration = `${($('#tickerText').textContent.length + 80) / 6}s`;
 }
 
 async function loadData() {
