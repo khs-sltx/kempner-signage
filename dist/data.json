@@ -8,15 +8,15 @@
    "allDay": false
   },
   {
-   "title": "Boys Soccer Tryouts",
-   "location": "KHS",
+   "title": "Girls Soccer Tryouts",
+   "location": "Football field/Track",
    "start": "2026-12-02T15:00:00-06:00",
    "end": "2026-12-02T17:00:00-06:00",
    "allDay": false
   },
   {
-   "title": "Girls Soccer Tryouts",
-   "location": "Football field/Track",
+   "title": "Boys Soccer Tryouts",
+   "location": "KHS",
    "start": "2026-12-02T15:00:00-06:00",
    "end": "2026-12-02T17:00:00-06:00",
    "allDay": false
@@ -29,8 +29,8 @@
    "allDay": false
   },
   {
-   "title": "Freshman B Boys Basketball FBISD Tourney",
-   "location": "TBA",
+   "title": "Boys Basketball Sophomore FBISD Tourney",
+   "location": "George Bush High School. (6707 FM-1464, Richmond, TX 77407, United States)",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "allDay": true
@@ -43,8 +43,8 @@
    "allDay": true
   },
   {
-   "title": "Boys Basketball Sophomore FBISD Tourney",
-   "location": "George Bush High School. (6707 FM-1464, Richmond, TX 77407, United States)",
+   "title": "Freshman B Boys Basketball FBISD Tourney",
+   "location": "TBA",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "allDay": true
@@ -120,13 +120,6 @@
    "allDay": false
   },
   {
-   "title": "KPTO Meeting",
-   "location": "library",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T19:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Choir Winter Concert",
    "location": "auditorium",
    "start": "2026-12-08T18:00:00-06:00",
@@ -134,10 +127,10 @@
    "allDay": false
   },
   {
-   "title": "KHS Sleigh Distribution Day",
-   "location": "Commons ; cafeteria",
-   "start": "2026-12-09T15:00:00-06:00",
-   "end": "2026-12-09T16:30:00-06:00",
+   "title": "KPTO Meeting",
+   "location": "library",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T19:00:00-06:00",
    "allDay": false
   },
   {
@@ -145,6 +138,13 @@
    "location": "800 wing",
    "start": "2026-12-09T15:00:00-06:00",
    "end": "2026-12-09T17:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KHS Sleigh Distribution Day",
+   "location": "Commons ; cafeteria",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T16:30:00-06:00",
    "allDay": false
   },
   {
