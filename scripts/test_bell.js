@@ -44,3 +44,15 @@ const cases = [
 for (const [args, expected] of cases) assert.strictEqual(card(...args), expected, `${args.slice(0, 3).join(' ')}`);
 assert.strictEqual($('#bellRow').hidden, true, 'time row hides when there is no time');
 console.log(`bell: ${cases.length} cases pass`);
+
+// Canva page comes from the clock, so a reloaded player resumes mid-deck instead of at slide 1.
+const pageFn = app.match(/function canvaPageAt[\s\S]*?\n}\n/);
+assert(pageFn, 'canvaPageAt not found in dist/app.js');
+const canvaPageAt = eval(`(${pageFn[0]})`);
+const t = 1_800_000_000_000; // any fixed moment; 12 s slides, 32 pages
+const first = canvaPageAt(t, 12, 32);
+assert.strictEqual(canvaPageAt(t + 12_000 * 6, 12, 32), (first - 1 + 6) % 32 + 1, 'six slides later');
+const all = new Set(Array.from({ length: 32 }, (_, i) => canvaPageAt(t + i * 12_000, 12, 32)));
+assert.strictEqual(all.size, 32, 'every slide shows once per loop');
+assert(Math.min(...all) === 1 && Math.max(...all) === 32, 'pages run 1 through 32');
+console.log('canva: page timing passes');

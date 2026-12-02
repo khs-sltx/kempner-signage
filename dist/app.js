@@ -227,19 +227,27 @@ function getSlideshowMedia(value) {
 
 // Canva's view embed has no autoplay, but it follows #<page> in its URL without reloading,
 // so we step pages ourselves. The slide count comes from data.json (read by the GitHub Action).
+// The page comes from the clock, not a counter: players like Devos reload the page on a timer,
+// and a counter would restart at slide 1 every time. This also keeps all screens in sync.
+function canvaPageAt(time, seconds, pages) {
+  return Math.floor(time / (seconds * 1000)) % pages + 1;
+}
+
 function startCanvaCycle(embedUrl) {
   clearInterval(canvaTimer);
   const path = new URL(embedUrl).pathname;
-  let page = 1;
+  let shown = 1;
   let src = embedUrl;
   canvaTimer = setInterval(() => {
     const pages = liveData.canva && new URL(liveData.canva.url).pathname === path ? liveData.canva.pages : 0;
     if (!pages) return;
-    page = page % pages + 1;
+    const page = canvaPageAt(Date.now(), Number($('#durationSelect').value), pages);
+    if (page === shown) return;
     // Reload at the start of each loop so admin edits in Canva show up.
     if (page === 1) src = `${embedUrl}&r=${Date.now()}`;
     canvaFrame.src = `${src}#${page}`;
-  }, Number($('#durationSelect').value) * 1000);
+    shown = page;
+  }, 1000);
 }
 
 function clearSlideshow() {
