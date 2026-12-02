@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7f2529">
+  <meta name="description" content="Kempner Display Studio is a polished prototype for creating school signage, live information screens, and Canva-powered displays.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Kempner Display Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Kempner Display Studio home">
+        <img src="assets/kempner-primary.png" alt="Kempner High School">
+        <span class="brand-rule" aria-hidden="true"></span>
+        <span class="brand-product"><strong>Display</strong><small>Studio</small></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="save-state" id="saveState"><i></i>All changes saved</span>
+        <button class="button secondary" id="shareButton" type="button">Copy player link</button>
+        <button class="button primary" id="presentButton" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+          Open player
+        </button>
+      </div>
+    </header>
+
+    <aside class="sidebar" aria-label="Display studio navigation">
+      <nav class="primary-nav">
+        <button class="nav-item active" type="button" data-view="screens">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          Screens
+        </button>
+        <button class="nav-item" type="button" data-view="layouts">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          Layouts
+        </button>
+        <button class="nav-item" type="button" data-view="media">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-5 3 3 3-3 5 5"/></svg>
+          Media
+        </button>
+        <button class="nav-item" type="button" data-view="schedule">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+          Schedule
+        </button>
+      </nav>
+
+      <div class="sidebar-label">Your screens</div>
+      <div class="screen-list">
+        <button class="screen-card active" type="button" data-screen="Main Lobby">
+          <span class="screen-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M9 21h6"/></svg></span>
+          <span><strong>Main Lobby</strong><small><i class="online"></i> Live now</small></span>
+          <span class="more" aria-hidden="true">•••</span>
+        </button>
+        <button class="screen-card" type="button" data-screen="Commons">
+          <span class="screen-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M9 21h6"/></svg></span>
+          <span><strong>Commons</strong><small><i class="online"></i> Live now</small></span>
+          <span class="more" aria-hidden="true">•••</span>
+        </button>
+        <button class="screen-card" type="button" data-screen="Library">
+          <span class="screen-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M9 21h6"/></svg></span>
+          <span><strong>Library</strong><small><i class="idle"></i> Scheduled</small></span>
+          <span class="more" aria-hidden="true">•••</span>
+        </button>
+      </div>
+
+      <button class="add-screen" type="button" id="addScreenButton">
+        <span>+</span> Add a screen
+      </button>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.6v-.2h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+          Settings
+        </button>
+        <div class="profile">
+          <span class="avatar">KH</span>
+          <span><strong>Kempner High School</strong><small>Campus workspace</small></span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <section class="canvas-panel" aria-labelledby="screenTitle">
+        <div class="panel-heading">
+          <div>
+            <div class="eyebrow">Editing screen</div>
+            <h1 id="screenTitle">Main Lobby</h1>
+          </div>
+          <div class="viewport-tools" aria-label="Preview size">
+            <button class="icon-button active" type="button" title="Landscape preview" aria-label="Landscape preview"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/></svg></button>
+            <button class="icon-button" type="button" title="Portrait preview" aria-label="Portrait preview"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/></svg></button>
+            <span class="zoom-value">Fit</span>
+          </div>
+        </div>
+
+        <div class="preview-wrap">
+          <div class="display-screen layout-spotlight" id="displayScreen">
+            <div class="canva-layer" id="canvaLayer" hidden>
+              <iframe id="canvaFrame" title="Canva presentation" allow="autoplay; fullscreen" loading="lazy"></iframe>
+            </div>
+            <div class="display-grid" id="displayGrid">
+              <header class="display-header">
+                <img src="assets/kempner-horizontal.png" alt="Kempner High School">
+                <div class="screen-time">
+                  <span id="screenDate">Wednesday, December 2</span>
+                  <strong id="screenClock">10:42 AM</strong>
+                </div>
+              </header>
+
+              <section class="hero-message">
+                <span class="screen-kicker">Today at Kempner</span>
+                <h2 id="previewHeadline">Cougars, make it count.</h2>
+                <p id="previewMessage">Bring your best energy, take care of each other and finish the week strong.</p>
+                <div class="hero-meta">
+                  <span class="tag">Campus update</span>
+                  <span>Updated moments ago</span>
+                </div>
+              </section>
+
+              <aside class="info-stack">
+                <article class="info-card next-card">
+                  <span class="card-label">Up next</span>
+                  <strong>4th period</strong>
+                  <div class="bell-time"><span>Begins</span><b>10:49</b></div>
+                </article>
+                <article class="info-card event-card">
+                  <span class="card-label">On campus</span>
+                  <strong>Senior panoramic photo</strong>
+                  <p>Friday • 9:15 a.m. • Competition Gym</p>
+                </article>
+              </aside>
+
+              <div class="visual-accent" aria-hidden="true">
+                <span>K</span>
+                <div class="orbit one"></div>
+                <div class="orbit two"></div>
+              </div>
+
+              <footer class="ticker" id="ticker">
+                <span class="ticker-label">Kempner now</span>
+                <div class="ticker-track"><span>Student Council applications close Friday &nbsp;•&nbsp; Girls basketball vs. Austin tonight at 7 &nbsp;•&nbsp; Library makerspace is open during all lunches</span></div>
+              </footer>
+            </div>
+            <div class="canva-overlay" id="canvaOverlay" hidden>
+              <div class="overlay-brand"><img src="assets/kempner-horizontal.png" alt="Kempner High School"></div>
+              <div class="overlay-time"><span id="overlayDate"></span><strong id="overlayClock"></strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-footer">
+          <span><i class="online"></i> Screen preview</span>
+          <span>1920 × 1080 • 16:9</span>
+          <button type="button" id="previewFullscreen">Full screen</button>
+        </div>
+      </section>
+
+      <aside class="inspector" aria-label="Screen controls">
+        <div class="inspector-tabs" role="tablist">
+          <button class="active" type="button" role="tab" aria-selected="true" data-tab="content">Content</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="style">Style</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="timing">Timing</button>
+        </div>
+
+        <div class="inspector-body" id="contentTab">
+          <section class="control-section">
+            <div class="section-title"><h2>Layout</h2><button type="button">Browse all</button></div>
+            <div class="layout-grid">
+              <button class="layout-option active" type="button" data-layout="spotlight"><span class="layout-thumb spotlight"><i></i><i></i><i></i></span><b>Spotlight</b></button>
+              <button class="layout-option" type="button" data-layout="split"><span class="layout-thumb split"><i></i><i></i><i></i></span><b>Split view</b></button>
+              <button class="layout-option" type="button" data-layout="bulletin"><span class="layout-thumb bulletin"><i></i><i></i><i></i></span><b>Bulletin</b></button>
+            </div>
+          </section>
+
+          <section class="control-section">
+            <div class="section-title"><h2>Message</h2><span class="status-chip">Live</span></div>
+            <label class="field-label" for="headlineInput">Headline</label>
+            <input class="text-input" id="headlineInput" type="text" maxlength="60" value="Cougars, make it count.">
+            <label class="field-label" for="messageInput">Supporting message</label>
+            <textarea class="text-input" id="messageInput" rows="3" maxlength="140">Bring your best energy, take care of each other and finish the week strong.</textarea>
+          </section>
+
+          <section class="control-section canva-section">
+            <div class="section-title">
+              <div class="canva-title"><span class="canva-mark">C</span><h2>Canva slideshow</h2></div>
+              <span class="new-chip">Embed</span>
+            </div>
+            <p class="help-text">Paste a public Canva presentation or published website link. The player requests autoplay and loops when Canva allows it.</p>
+            <label class="field-label" for="canvaInput">Public Canva URL</label>
+            <div class="input-action">
+              <input class="text-input" id="canvaInput" type="url" placeholder="https://www.canva.com/design/.../view">
+              <button type="button" id="applyCanva">Add</button>
+            </div>
+            <div class="embed-state" id="embedState" hidden>
+              <span><i></i> Canva slideshow connected</span>
+              <button type="button" id="removeCanva">Remove</button>
+            </div>
+          </section>
+
+          <section class="control-section compact-controls">
+            <div class="toggle-row"><span><strong>Show date</strong><small>Full date in the upper right</small></span><label class="switch"><input id="dateToggle" type="checkbox" checked><span></span></label></div>
+            <div class="toggle-row"><span><strong>Show time</strong><small>Updates every minute</small></span><label class="switch"><input id="timeToggle" type="checkbox" checked><span></span></label></div>
+            <div class="toggle-row"><span><strong>News ticker</strong><small>Scroll announcements along the bottom</small></span><label class="switch"><input id="tickerToggle" type="checkbox" checked><span></span></label></div>
+          </section>
+        </div>
+
+        <div class="inspector-body tab-panel" id="styleTab" hidden>
+          <section class="control-section">
+            <div class="section-title"><h2>Kempner palette</h2><span class="status-chip">Official</span></div>
+            <div class="palette-row">
+              <button class="swatch active" style="--swatch:#7f2529" data-color="#7f2529" aria-label="Kempner maroon"></button>
+              <button class="swatch" style="--swatch:#968e89" data-color="#968e89" aria-label="Kempner gray"></button>
+              <button class="swatch" style="--swatch:#202124" data-color="#202124" aria-label="Charcoal"></button>
+            </div>
+            <p class="help-text">The official maroon remains the primary brand color. Gray is reserved for supporting accents.</p>
+          </section>
+          <section class="control-section">
+            <div class="section-title"><h2>Display options</h2></div>
+            <div class="toggle-row"><span><strong>High contrast</strong><small>Optimized for hallway viewing</small></span><label class="switch"><input id="contrastToggle" type="checkbox" checked><span></span></label></div>
+            <div class="toggle-row"><span><strong>Motion</strong><small>Subtle background animation</small></span><label class="switch"><input id="motionToggle" type="checkbox" checked><span></span></label></div>
+          </section>
+        </div>
+
+        <div class="inspector-body tab-panel" id="timingTab" hidden>
+          <section class="control-section">
+            <div class="section-title"><h2>Playback</h2></div>
+            <label class="field-label" for="durationSelect">Slide duration</label>
+            <select class="text-input select-input" id="durationSelect"><option>8 seconds</option><option selected>12 seconds</option><option>20 seconds</option><option>30 seconds</option></select>
+            <label class="field-label" for="scheduleSelect">Display schedule</label>
+            <select class="text-input select-input" id="scheduleSelect"><option selected>School days • 6:30 a.m.–5 p.m.</option><option>Always on</option><option>Custom schedule</option></select>
+          </section>
+          <section class="control-section">
+            <div class="schedule-preview"><span>WED</span><div><strong>Live all school day</strong><small>6:30 a.m. – 5:00 p.m.</small></div></div>
+            <div class="schedule-preview muted"><span>SAT</span><div><strong>Screen sleeping</strong><small>Saves power after hours</small></div></div>
+          </section>
+        </div>
+
+        <div class="inspector-footer">
+          <button class="button secondary" type="button" id="saveDraft">Save draft</button>
+          <button class="button primary" type="button" id="updateScreen">Update screen</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="player-view" id="playerView" hidden>
+    <button class="player-close" id="closePlayer" type="button" aria-label="Close player">×</button>
+    <div class="player-mount" id="playerMount"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="simple-dialog" id="simpleDialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <span class="dialog-icon">+</span>
+    <h2>Add a screen</h2>
+    <p>Connect a Devos player or open the player link on any browser-based display.</p>
+    <button class="button primary dialog-done" type="button">Got it</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
