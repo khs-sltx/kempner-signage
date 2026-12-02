@@ -36,6 +36,8 @@ const cases = [
   [[wed, 'Wed', '9:00', { [wed]: { schedule: 'Regular', noSchool: true } }], 'Today | No school today |  | '],
   [[wed, 'Wed', '9:00', { [wed]: { schedule: null, noSchool: false } }], 'Enrichment schedule • Now | 2nd period | Ends | 9:11'], // blank in Notion
   [[wed, 'Mon', '9:00', {}], 'Regular schedule • Now | 2nd period | Ends | 9:19'],                    // no Notion data
+  [[wed, 'Mon', '12:30', {}], 'Regular schedule • Now | 5th period & lunch | Ends | 12:56'],          // A and B lunch share one block
+  [[wed, 'Wed', '11:46', enrichment], 'Enrichment schedule • Now | 5th period & lunch | Ends | 1:06'],
   [['2026-12-05', 'Sat', '9:00', {}], 'Today | No school today |  | '],
 ];
 

@@ -20,11 +20,11 @@ let toastTimer;
 let canvaTimer;
 let liveData = {};
 
-// Official KHS 2026-27 bell schedule. Which one applies comes from data.json (Notion Academic Calendar).
+// Official KHS 2026-27 bell schedule (Canva deck slide 2). 5th period holds A and B lunch, so it is one block. Which schedule applies comes from data.json (Notion Academic Calendar).
 const BELLS = {
-  Regular: [['1st period', '7:30', '8:22'], ['2nd period', '8:27', '9:19'], ['3rd period', '9:24', '10:16'], ['4th period', '10:21', '11:21'], ['A lunch', '11:21', '11:51'], ['5th period', '11:56', '12:56'], ['6th period', '13:01', '13:53'], ['7th period', '13:58', '14:50']],
-  Enrichment: [['1st period', '7:30', '8:18'], ['2nd period', '8:23', '9:11'], ['3rd period', '9:16', '10:04'], ['Advisory', '10:09', '10:53'], ['4th period', '10:58', '11:46'], ['A lunch', '11:46', '12:16'], ['5th period', '12:21', '13:06'], ['6th period', '13:11', '13:58'], ['7th period', '14:03', '14:50']],
-  Activity: [['1st period', '7:30', '8:20'], ['2nd period', '8:25', '9:15'], ['3rd period', '9:20', '10:10'], ['4th period', '10:15', '11:05'], ['A lunch', '11:05', '11:35'], ['5th period', '11:40', '12:30'], ['6th period', '12:35', '13:25'], ['7th period', '13:30', '14:20'], ['Activity', '14:25', '14:50']]
+  Regular: [['1st period', '7:30', '8:22'], ['2nd period', '8:27', '9:19'], ['3rd period', '9:24', '10:16'], ['4th period', '10:21', '11:21'], ['5th period & lunch', '11:21', '12:56'], ['6th period', '13:01', '13:53'], ['7th period', '13:58', '14:50']],
+  Enrichment: [['1st period', '7:30', '8:18'], ['2nd period', '8:23', '9:11'], ['3rd period', '9:16', '10:04'], ['Advisory', '10:09', '10:53'], ['4th period', '10:58', '11:46'], ['5th period & lunch', '11:46', '13:06'], ['6th period', '13:11', '13:58'], ['7th period', '14:03', '14:50']],
+  Activity: [['1st period', '7:30', '8:20'], ['2nd period', '8:25', '9:15'], ['3rd period', '9:20', '10:10'], ['4th period', '10:15', '11:05'], ['5th period & lunch', '11:05', '12:30'], ['6th period', '12:35', '13:25'], ['7th period', '13:30', '14:20'], ['Activity', '14:25', '14:50']]
 };
 const toMinutes = hm => { const [h, m] = hm.split(':'); return h * 60 + +m; };
 const to12h = hm => { const [h, m] = hm.split(':'); return `${(h % 12) || 12}:${m}`; };
@@ -72,7 +72,7 @@ function updateEvents() {
   const now = Date.now();
   const upcoming = (liveData.events || []).filter(event => new Date(event.allDay ? `${event.end}T00:00:00` : event.end) > now);
   const list = $('#eventList');
-  list.replaceChildren(...upcoming.slice(0, 3).map(event => {
+  list.replaceChildren(...upcoming.slice(0, 2).map(event => {
     const item = document.createElement('li');
     const title = document.createElement('strong');
     const meta = document.createElement('p');
