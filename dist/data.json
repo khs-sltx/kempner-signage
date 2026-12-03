@@ -1,41 +1,6 @@
 {
  "events": [
   {
-   "title": "Girls Soccer Tryouts",
-   "location": "Football Field/Track",
-   "start": "2026-12-02T05:15:00-06:00",
-   "end": "2026-12-02T07:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Girls Soccer Tryouts",
-   "location": "Football field/Track",
-   "start": "2026-12-02T15:00:00-06:00",
-   "end": "2026-12-02T17:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Boys Soccer Tryouts",
-   "location": "KHS",
-   "start": "2026-12-02T15:00:00-06:00",
-   "end": "2026-12-02T17:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Baseball Parent Meeting",
-   "location": "commons",
-   "start": "2026-12-02T18:00:00-06:00",
-   "end": "2026-12-02T20:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Boys Basketball Sophomore FBISD Tourney",
-   "location": "George Bush High School. (6707 FM-1464, Richmond, TX 77407, United States)",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "allDay": true
-  },
-  {
    "title": "Varsity Boys Basketball @ Carlisle-Krugar Classic",
    "location": "Clear Lake",
    "start": "2026-12-03",
@@ -45,6 +10,13 @@
   {
    "title": "Freshman B Boys Basketball FBISD Tourney",
    "location": "TBA",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "allDay": true
+  },
+  {
+   "title": "Boys Basketball Sophomore FBISD Tourney",
+   "location": "George Bush High School. (6707 FM-1464, Richmond, TX 77407, United States)",
    "start": "2026-12-03",
    "end": "2026-12-06",
    "allDay": true
@@ -120,13 +92,6 @@
    "allDay": false
   },
   {
-   "title": "KPTO Meeting",
-   "location": "library",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T19:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Choir Winter Concert",
    "location": "auditorium",
    "start": "2026-12-08T18:00:00-06:00",
@@ -134,10 +99,10 @@
    "allDay": false
   },
   {
-   "title": "KHS Sleigh Distribution Day",
-   "location": "Commons ; cafeteria",
-   "start": "2026-12-09T15:00:00-06:00",
-   "end": "2026-12-09T16:30:00-06:00",
+   "title": "KPTO Meeting",
+   "location": "library",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T19:00:00-06:00",
    "allDay": false
   },
   {
@@ -145,6 +110,13 @@
    "location": "800 wing",
    "start": "2026-12-09T15:00:00-06:00",
    "end": "2026-12-09T17:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KHS Sleigh Distribution Day",
+   "location": "Commons ; cafeteria",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T16:30:00-06:00",
    "allDay": false
   },
   {
@@ -232,17 +204,17 @@
    "allDay": false
   },
   {
-   "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
-   "location": "auxiliary gym; Competition Gym",
-   "start": "2026-12-15T16:30:00-06:00",
-   "end": "2026-12-15T21:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
    "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
    "start": "2026-12-15T16:30:00-06:00",
    "end": "2026-12-15T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
+   "location": "auxiliary gym; Competition Gym",
+   "start": "2026-12-15T16:30:00-06:00",
+   "end": "2026-12-15T21:00:00-06:00",
    "allDay": false
   },
   {
@@ -265,13 +237,16 @@
    "start": "2026-12-15T19:00:00-06:00",
    "end": "2026-12-15T21:00:00-06:00",
    "allDay": false
+  },
+  {
+   "title": "Secret Santa Orchestra Holiday Social",
+   "location": "Sugar Land Middle School; Orchestra Room",
+   "start": "2026-12-16T15:00:00-06:00",
+   "end": "2026-12-16T16:30:00-06:00",
+   "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-02": {
-   "schedule": "Enrichment",
-   "noSchool": false
-  },
   "2026-12-03": {
    "schedule": "Enrichment",
    "noSchool": false
@@ -665,6 +640,10 @@
    "noSchool": true
   },
   "2027-03-11": {
+   "schedule": null,
+   "noSchool": true
+  },
+  "2027-03-12": {
    "schedule": null,
    "noSchool": true
   }
