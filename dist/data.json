@@ -29,17 +29,17 @@
    "allDay": false
   },
   {
-   "title": "Boy's/Girls Varsity Swimming vs Galveston Ball HS",
-   "location": "Don Cook Natatorium (16255 Lexington Blvd, Sugar Land, TX 77479, United States)",
-   "start": "2026-12-03T17:00:00-06:00",
-   "end": "2026-12-03T19:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "SLMS Band Winter Concert",
    "location": "auditorium",
    "start": "2026-12-03T17:00:00-06:00",
    "end": "2026-12-03T19:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Boy's/Girls Varsity Swimming vs Galveston Ball HS",
+   "location": "Don Cook Natatorium (16255 Lexington Blvd, Sugar Land, TX 77479, United States)",
+   "start": "2026-12-03T17:00:00-06:00",
+   "end": "2026-12-03T19:00:00-06:00",
    "allDay": false
   },
   {
@@ -92,17 +92,17 @@
    "allDay": false
   },
   {
-   "title": "Choir Winter Concert",
-   "location": "auditorium",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T18:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "KPTO Meeting",
    "location": "library",
    "start": "2026-12-08T18:00:00-06:00",
    "end": "2026-12-08T19:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Choir Winter Concert",
+   "location": "auditorium",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T18:00:00-06:00",
    "allDay": false
   },
   {
