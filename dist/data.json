@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "title": "Freshman B Boys Basketball FBISD Tourney",
-   "location": "TBA",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "allDay": true
-  },
-  {
    "title": "Varsity Boys Basketball @ Carlisle-Krugar Classic",
    "location": "Clear Lake",
    "start": "2026-12-03",
@@ -22,6 +15,13 @@
    "allDay": true
   },
   {
+   "title": "Freshman B Boys Basketball FBISD Tourney",
+   "location": "TBA",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "allDay": true
+  },
+  {
    "title": "NHS Member Meeting",
    "location": "auditorium",
    "start": "2026-12-03T07:00:00-06:00",
@@ -29,17 +29,17 @@
    "allDay": false
   },
   {
-   "title": "Boy's/Girls Varsity Swimming vs Galveston Ball HS",
-   "location": "Don Cook Natatorium (16255 Lexington Blvd, Sugar Land, TX 77479, United States)",
-   "start": "2026-12-03T17:00:00-06:00",
-   "end": "2026-12-03T19:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "SLMS Band Winter Concert",
    "location": "auditorium",
    "start": "2026-12-03T17:00:00-06:00",
    "end": "2026-12-03T19:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Boy's/Girls Varsity Swimming vs Galveston Ball HS",
+   "location": "Don Cook Natatorium (16255 Lexington Blvd, Sugar Land, TX 77479, United States)",
+   "start": "2026-12-03T17:00:00-06:00",
+   "end": "2026-12-03T19:00:00-06:00",
    "allDay": false
   },
   {
@@ -92,17 +92,17 @@
    "allDay": false
   },
   {
-   "title": "KPTO Meeting",
-   "location": "library",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T19:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Choir Winter Concert",
    "location": "auditorium",
    "start": "2026-12-08T18:00:00-06:00",
    "end": "2026-12-08T18:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KPTO Meeting",
+   "location": "library",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T19:00:00-06:00",
    "allDay": false
   },
   {
