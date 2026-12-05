@@ -22,13 +22,6 @@
    "allDay": true
   },
   {
-   "title": "F/JV/V Girls Basketball vs Crawford HS",
-   "location": "KHS",
-   "start": "2026-12-04T17:00:00-06:00",
-   "end": "2026-12-04T20:30:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "SAT Testing",
    "location": "200 wing",
    "start": "2026-12-05T07:30:00-06:00",
@@ -183,17 +176,17 @@
    "allDay": false
   },
   {
-   "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
-   "location": "auxiliary gym; Competition Gym",
-   "start": "2026-12-15T16:30:00-06:00",
-   "end": "2026-12-15T21:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
    "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
    "start": "2026-12-15T16:30:00-06:00",
    "end": "2026-12-15T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
+   "location": "auxiliary gym; Competition Gym",
+   "start": "2026-12-15T16:30:00-06:00",
+   "end": "2026-12-15T21:00:00-06:00",
    "allDay": false
   },
   {
@@ -239,6 +232,13 @@
    "allDay": false
   },
   {
+   "title": "JV/V Girls Soccer @ Mayde Creek HS Scrimmage",
+   "location": "Mayde Creek High School (19202 Groeschke Rd, Houston, TX 77084, United States)",
+   "start": "2026-12-17T16:30:00-06:00",
+   "end": "2026-12-17T20:30:00-06:00",
+   "allDay": false
+  },
+  {
    "title": "JV A/JV B/V Boys Soccer vs Bush",
    "location": "KHS",
    "start": "2026-12-17T16:30:00-06:00",
@@ -246,18 +246,21 @@
    "allDay": false
   },
   {
-   "title": "JV/V Girls Soccer @ Mayde Creek HS Scrimmage",
-   "location": "Mayde Creek High School (19202 Groeschke Rd, Houston, TX 77084, United States)",
-   "start": "2026-12-17T16:30:00-06:00",
-   "end": "2026-12-17T20:30:00-06:00",
+   "title": "F/JV/V Girls Basketball vs Tomas",
+   "location": "auxiliary gym; Competition Gym",
+   "start": "2026-12-18T14:00:00-06:00",
+   "end": "2026-12-18T18:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball @ Tomas",
+   "location": "tomas high school",
+   "start": "2026-12-18T16:30:00-06:00",
+   "end": "2026-12-18T22:00:00-06:00",
    "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-04": {
-   "schedule": "Regular",
-   "noSchool": false
-  },
   "2026-12-05": {
    "schedule": null,
    "noSchool": true
@@ -651,6 +654,10 @@
    "noSchool": true
   },
   "2027-03-13": {
+   "schedule": null,
+   "noSchool": true
+  },
+  "2027-03-14": {
    "schedule": null,
    "noSchool": true
   }
