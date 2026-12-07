@@ -50,17 +50,17 @@
    "allDay": false
   },
   {
-   "title": "KHS Sleigh Distribution Day",
-   "location": "Commons ; cafeteria",
-   "start": "2026-12-09T15:00:00-06:00",
-   "end": "2026-12-09T16:30:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Engineering Competition (Bird)",
    "location": "800 wing",
    "start": "2026-12-09T15:00:00-06:00",
    "end": "2026-12-09T17:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KHS Sleigh Distribution Day",
+   "location": "Commons ; cafeteria",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T16:30:00-06:00",
    "allDay": false
   },
   {
@@ -148,17 +148,17 @@
    "allDay": false
   },
   {
-   "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
-   "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
-   "start": "2026-12-15T16:30:00-06:00",
-   "end": "2026-12-15T21:30:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
    "location": "auxiliary gym; Competition Gym",
    "start": "2026-12-15T16:30:00-06:00",
    "end": "2026-12-15T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
+   "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
+   "start": "2026-12-15T16:30:00-06:00",
+   "end": "2026-12-15T21:30:00-06:00",
    "allDay": false
   },
   {
@@ -240,10 +240,6 @@
   }
  ],
  "schedules": {
-  "2026-12-06": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-07": {
    "schedule": "Regular",
    "noSchool": false
@@ -637,6 +633,10 @@
    "noSchool": true
   },
   "2027-03-15": {
+   "schedule": "Regular",
+   "noSchool": false
+  },
+  "2027-03-16": {
    "schedule": "Regular",
    "noSchool": false
   }
