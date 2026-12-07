@@ -22,14 +22,14 @@
    "allDay": false
   },
   {
-   "title": "Freshman A/Freshman B/JV Boys Basketball vs Terry",
+   "title": "Freshman A/Freshman B/JV/Varsity Boys Basketball vs Terry",
    "location": "KHS; Competition Gym; auxiliary gym",
    "start": "2026-12-08T16:00:00-06:00",
    "end": "2026-12-08T19:30:00-06:00",
    "allDay": false
   },
   {
-   "title": "Freshman A/Freshman B/JV/Varsity Boys Basketball vs Terry",
+   "title": "Freshman A/Freshman B/JV Boys Basketball vs Terry",
    "location": "KHS; Competition Gym; auxiliary gym",
    "start": "2026-12-08T16:00:00-06:00",
    "end": "2026-12-08T19:30:00-06:00",
@@ -43,13 +43,6 @@
    "allDay": false
   },
   {
-   "title": "Choir Winter Concert",
-   "location": "auditorium",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T18:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "KPTO Meeting",
    "location": "library",
    "start": "2026-12-08T18:00:00-06:00",
@@ -57,10 +50,10 @@
    "allDay": false
   },
   {
-   "title": "KHS Sleigh Distribution Day",
-   "location": "Commons ; cafeteria",
-   "start": "2026-12-09T15:00:00-06:00",
-   "end": "2026-12-09T16:30:00-06:00",
+   "title": "Choir Winter Concert",
+   "location": "auditorium",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T18:00:00-06:00",
    "allDay": false
   },
   {
@@ -68,6 +61,13 @@
    "location": "800 wing",
    "start": "2026-12-09T15:00:00-06:00",
    "end": "2026-12-09T17:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KHS Sleigh Distribution Day",
+   "location": "Commons ; cafeteria",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T16:30:00-06:00",
    "allDay": false
   },
   {
@@ -148,17 +148,17 @@
    "allDay": false
   },
   {
-   "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
-   "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
-   "start": "2026-12-15T16:30:00-06:00",
-   "end": "2026-12-15T21:30:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
    "location": "auxiliary gym; Competition Gym",
    "start": "2026-12-15T16:30:00-06:00",
    "end": "2026-12-15T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
+   "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
+   "start": "2026-12-15T16:30:00-06:00",
+   "end": "2026-12-15T21:30:00-06:00",
    "allDay": false
   },
   {
@@ -643,6 +643,6 @@
  },
  "canva": {
   "url": "https://www.canva.com/design/DAHS2Ddi4H8/COqdlnsnFmRc9v7-c8-GTw/view",
-  "pages": 31
+  "pages": 30
  }
 }
