@@ -43,13 +43,6 @@
    "allDay": false
   },
   {
-   "title": "KPTO Meeting",
-   "location": "library",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T19:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Choir Winter Concert",
    "location": "auditorium",
    "start": "2026-12-08T18:00:00-06:00",
@@ -57,10 +50,10 @@
    "allDay": false
   },
   {
-   "title": "Engineering Competition (Bird)",
-   "location": "800 wing",
-   "start": "2026-12-09T15:00:00-06:00",
-   "end": "2026-12-09T17:30:00-06:00",
+   "title": "KPTO Meeting",
+   "location": "library",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T19:00:00-06:00",
    "allDay": false
   },
   {
@@ -68,6 +61,13 @@
    "location": "Commons ; cafeteria",
    "start": "2026-12-09T15:00:00-06:00",
    "end": "2026-12-09T16:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Engineering Competition (Bird)",
+   "location": "800 wing",
+   "start": "2026-12-09T15:00:00-06:00",
+   "end": "2026-12-09T17:30:00-06:00",
    "allDay": false
   },
   {
