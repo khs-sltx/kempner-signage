@@ -15,14 +15,14 @@
    "allDay": false
   },
   {
-   "title": "Freshman A/Freshman B/JV Boys Basketball vs Terry",
+   "title": "Freshman A/Freshman B/JV/Varsity Boys Basketball vs Terry",
    "location": "KHS; Competition Gym; auxiliary gym",
    "start": "2026-12-08T16:00:00-06:00",
    "end": "2026-12-08T19:30:00-06:00",
    "allDay": false
   },
   {
-   "title": "Freshman A/Freshman B/JV/Varsity Boys Basketball vs Terry",
+   "title": "Freshman A/Freshman B/JV Boys Basketball vs Terry",
    "location": "KHS; Competition Gym; auxiliary gym",
    "start": "2026-12-08T16:00:00-06:00",
    "end": "2026-12-08T19:30:00-06:00",
@@ -36,17 +36,17 @@
    "allDay": false
   },
   {
-   "title": "Choir Winter Concert",
-   "location": "auditorium",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T18:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "KPTO Meeting",
    "location": "library",
    "start": "2026-12-08T18:00:00-06:00",
    "end": "2026-12-08T19:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Choir Winter Concert",
+   "location": "auditorium",
+   "start": "2026-12-08T18:00:00-06:00",
+   "end": "2026-12-08T18:00:00-06:00",
    "allDay": false
   },
   {
@@ -232,17 +232,17 @@
    "allDay": true
   },
   {
-   "title": "Freshman B Boys Basketball vs Randle",
-   "location": "KHS; Competition Gym",
-   "start": "2026-12-21T10:00:00-06:00",
-   "end": "2026-12-21T12:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
    "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
    "start": "2026-12-21T10:00:00-06:00",
    "end": "2026-12-21T13:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman B Boys Basketball vs Randle",
+   "location": "KHS; Competition Gym",
+   "start": "2026-12-21T10:00:00-06:00",
+   "end": "2026-12-21T12:00:00-06:00",
    "allDay": false
   },
   {
