@@ -1,34 +1,6 @@
 {
  "events": [
   {
-   "title": "TMEA Area Auditions Choir",
-   "location": "",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "allDay": true
-  },
-  {
-   "title": "Boys/Girls Varsity Swimming @ Travis",
-   "location": "Aquatic Practice Facility",
-   "start": "2026-12-10T17:00:00-06:00",
-   "end": "2026-12-10T19:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Winter Orchestra Concert",
-   "location": "auditorium; Common/Cafeteria",
-   "start": "2026-12-10T18:30:00-06:00",
-   "end": "2026-12-10T20:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "A Christmas Carol",
-   "location": "Black Box",
-   "start": "2026-12-10T19:00:00-06:00",
-   "end": "2026-12-10T21:30:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Men's Fest with SLMS caroling Choir",
    "location": "",
    "start": "2026-12-11",
@@ -191,10 +163,6 @@
   }
  ],
  "schedules": {
-  "2026-12-10": {
-   "schedule": "Enrichment",
-   "noSchool": false
-  },
   "2026-12-11": {
    "schedule": "Regular",
    "noSchool": false
@@ -590,6 +558,10 @@
   "2027-03-19": {
    "schedule": "Regular",
    "noSchool": false
+  },
+  "2027-03-20": {
+   "schedule": null,
+   "noSchool": true
   }
  },
  "canva": {
