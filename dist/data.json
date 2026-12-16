@@ -57,17 +57,17 @@
    "allDay": true
   },
   {
-   "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
-   "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
-   "start": "2026-12-21T10:00:00-06:00",
-   "end": "2026-12-21T13:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Freshman B Boys Basketball vs Randle",
    "location": "KHS; Competition Gym",
    "start": "2026-12-21T10:00:00-06:00",
    "end": "2026-12-21T12:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
+   "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
+   "start": "2026-12-21T10:00:00-06:00",
+   "end": "2026-12-21T13:00:00-06:00",
    "allDay": false
   },
   {
@@ -78,17 +78,17 @@
    "allDay": false
   },
   {
-   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
-   "location": "Conroe HS",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "allDay": true
-  },
-  {
    "title": "Girls Varsity Basketball @ Mansfield Tournament",
    "location": "TBA",
    "start": "2026-12-28",
    "end": "2026-12-31",
+   "allDay": true
+  },
+  {
+   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
+   "location": "Conroe HS",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
    "allDay": true
   }
  ],
