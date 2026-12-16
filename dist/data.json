@@ -1,41 +1,6 @@
 {
  "events": [
   {
-   "title": "JV A/JV B/V Boys Soccer @ Elkins Scrimmage",
-   "location": "Elkins High School Soccer Field (7007 Knights Ct, Missouri City, TX 77459, United States)",
-   "start": "2026-12-15T16:30:00-06:00",
-   "end": "2026-12-15T21:30:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Freshman A/B/JV/V Boys Basketball vs LCISD HS",
-   "location": "auxiliary gym; Competition Gym",
-   "start": "2026-12-15T16:30:00-06:00",
-   "end": "2026-12-15T21:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "F/JV/V Girls Basketball @ LCISD HS",
-   "location": "Lamar Consolidated High School (4606 Mustang Ave, Rosenberg, TX 77471, United States)",
-   "start": "2026-12-15T17:00:00-06:00",
-   "end": "2026-12-15T20:30:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "JV/V Girls Soccer vs Stafford",
-   "location": "Football field",
-   "start": "2026-12-15T17:30:00-06:00",
-   "end": "2026-12-15T21:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Band Concert",
-   "location": "auditorium",
-   "start": "2026-12-15T19:00:00-06:00",
-   "end": "2026-12-15T21:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Secret Santa Orchestra Holiday Social",
    "location": "Sugar Land Middle School; Orchestra Room",
    "start": "2026-12-16T15:00:00-06:00",
@@ -113,25 +78,21 @@
    "allDay": false
   },
   {
-   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
-   "location": "Conroe HS",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "allDay": true
-  },
-  {
    "title": "Girls Varsity Basketball @ Mansfield Tournament",
    "location": "TBA",
    "start": "2026-12-28",
    "end": "2026-12-31",
    "allDay": true
+  },
+  {
+   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
+   "location": "Conroe HS",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "allDay": true
   }
  ],
  "schedules": {
-  "2026-12-15": {
-   "schedule": "Regular",
-   "noSchool": false
-  },
   "2026-12-16": {
    "schedule": "Enrichment",
    "noSchool": false
@@ -525,6 +486,10 @@
    "noSchool": false
   },
   "2027-03-24": {
+   "schedule": "Enrichment",
+   "noSchool": false
+  },
+  "2027-03-25": {
    "schedule": "Enrichment",
    "noSchool": false
   }
