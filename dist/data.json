@@ -78,17 +78,17 @@
    "allDay": false
   },
   {
-   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
-   "location": "Conroe HS",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "allDay": true
-  },
-  {
    "title": "Girls Varsity Basketball @ Mansfield Tournament",
    "location": "TBA",
    "start": "2026-12-28",
    "end": "2026-12-31",
+   "allDay": true
+  },
+  {
+   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
+   "location": "Conroe HS",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
    "allDay": true
   }
  ],
