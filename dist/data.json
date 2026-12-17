@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "title": "Secret Santa Orchestra Holiday Social",
-   "location": "Sugar Land Middle School; Orchestra Room",
-   "start": "2026-12-16T15:00:00-06:00",
-   "end": "2026-12-16T16:30:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Science National Honor Society",
    "location": "Room 809",
    "start": "2026-12-17T07:00:00-06:00",
@@ -78,25 +71,21 @@
    "allDay": false
   },
   {
-   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
-   "location": "Conroe HS",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "allDay": true
-  },
-  {
    "title": "Girls Varsity Basketball @ Mansfield Tournament",
    "location": "TBA",
    "start": "2026-12-28",
    "end": "2026-12-31",
    "allDay": true
+  },
+  {
+   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
+   "location": "Conroe HS",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "allDay": true
   }
  ],
  "schedules": {
-  "2026-12-16": {
-   "schedule": "Enrichment",
-   "noSchool": false
-  },
   "2026-12-17": {
    "schedule": "Enrichment",
    "noSchool": false
@@ -492,6 +481,10 @@
   "2027-03-25": {
    "schedule": "Enrichment",
    "noSchool": false
+  },
+  "2027-03-26": {
+   "schedule": null,
+   "noSchool": true
   }
  },
  "canva": {
