@@ -1,24 +1,17 @@
 {
  "events": [
   {
-   "title": "Boys/Girls Varsity Swimming vs College Meet",
-   "location": "Don Cook Natatorium (16255 Lexington Blvd, Sugar Land, TX 77479, United States)",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "allDay": true
+   "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
+   "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
+   "start": "2026-12-21T10:00:00-06:00",
+   "end": "2026-12-21T13:00:00-06:00",
+   "allDay": false
   },
   {
    "title": "Freshman B Boys Basketball vs Randle",
    "location": "KHS; Competition Gym",
    "start": "2026-12-21T10:00:00-06:00",
    "end": "2026-12-21T12:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
-   "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
-   "start": "2026-12-21T10:00:00-06:00",
-   "end": "2026-12-21T13:00:00-06:00",
    "allDay": false
   },
   {
@@ -41,13 +34,16 @@
    "start": "2026-12-28",
    "end": "2026-12-31",
    "allDay": true
+  },
+  {
+   "title": "Girls JV/V Soccer vs Wisdom",
+   "location": "KHS",
+   "start": "2027-01-02T10:00:00-06:00",
+   "end": "2027-01-02T15:00:00-06:00",
+   "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-19": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-20": {
    "schedule": null,
    "noSchool": true
@@ -443,6 +439,10 @@
   "2027-03-28": {
    "schedule": null,
    "noSchool": true
+  },
+  "2027-03-29": {
+   "schedule": "Regular",
+   "noSchool": false
   }
  },
  "canva": {
