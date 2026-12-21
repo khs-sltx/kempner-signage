@@ -1,17 +1,17 @@
 {
  "events": [
   {
-   "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
-   "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
-   "start": "2026-12-21T10:00:00-06:00",
-   "end": "2026-12-21T13:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "Freshman B Boys Basketball vs Randle",
    "location": "KHS; Competition Gym",
    "start": "2026-12-21T10:00:00-06:00",
    "end": "2026-12-21T12:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/JV/V Boys Basketball vs Randle @ Wheeler Field House",
+   "location": "Wheeler Fieldhouse (16403 Lexington Blvd, Sugar Land, TX 77479, United States)",
+   "start": "2026-12-21T10:00:00-06:00",
+   "end": "2026-12-21T13:00:00-06:00",
    "allDay": false
   },
   {
@@ -44,10 +44,6 @@
   }
  ],
  "schedules": {
-  "2026-12-20": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-21": {
    "schedule": null,
    "noSchool": true
@@ -441,6 +437,10 @@
    "noSchool": true
   },
   "2027-03-29": {
+   "schedule": "Regular",
+   "noSchool": false
+  },
+  "2027-03-30": {
    "schedule": "Regular",
    "noSchool": false
   }
