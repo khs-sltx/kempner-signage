@@ -1,17 +1,17 @@
 {
  "events": [
   {
-   "title": "Girls Varsity Basketball @ Mansfield Tournament",
-   "location": "TBA",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "allDay": true
-  },
-  {
    "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
    "location": "Conroe HS",
    "start": "2026-12-28",
    "end": "2026-12-30",
+   "allDay": true
+  },
+  {
+   "title": "Girls Varsity Basketball @ Mansfield Tournament",
+   "location": "TBA",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
    "allDay": true
   },
   {
@@ -22,13 +22,6 @@
    "allDay": false
   },
   {
-   "title": "Freshman A/B/JV/V Boys Basketball @ Marshall",
-   "location": "Thurgood Marshall High School (1220 Buffalo Run, Missouri City, TX 77489, United States)",
-   "start": "2027-01-05T10:00:00-06:00",
-   "end": "2027-01-05T15:00:00-06:00",
-   "allDay": false
-  },
-  {
    "title": "JV/V Girls Basketball vs Marshall (Middle School Night)",
    "location": "KHS; auxiliary gym; Competition Gym",
    "start": "2027-01-05T10:00:00-06:00",
@@ -36,10 +29,10 @@
    "allDay": false
   },
   {
-   "title": "JV A/JV B/V Boys Soccer vs Dulles",
-   "location": "KHS",
-   "start": "2027-01-05T17:30:00-06:00",
-   "end": "2027-01-05T21:00:00-06:00",
+   "title": "Freshman A/B/JV/V Boys Basketball @ Marshall",
+   "location": "Thurgood Marshall High School (1220 Buffalo Run, Missouri City, TX 77489, United States)",
+   "start": "2027-01-05T10:00:00-06:00",
+   "end": "2027-01-05T15:00:00-06:00",
    "allDay": false
   },
   {
@@ -51,6 +44,13 @@
   },
   {
    "title": "JV/V Girls Soccer @ Dulles HS",
+   "location": "KHS",
+   "start": "2027-01-05T17:30:00-06:00",
+   "end": "2027-01-05T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/JV B/V Boys Soccer vs Dulles",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
