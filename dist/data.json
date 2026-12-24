@@ -22,6 +22,13 @@
    "allDay": false
   },
   {
+   "title": "JV/V Girls Basketball vs Marshall (Middle School Night)",
+   "location": "KHS; auxiliary gym; Competition Gym",
+   "start": "2027-01-05T10:00:00-06:00",
+   "end": "2027-01-05T15:00:00-06:00",
+   "allDay": false
+  },
+  {
    "title": "Freshman A/B/JV/V Boys Basketball @ Marshall",
    "location": "Thurgood Marshall High School (1220 Buffalo Run, Missouri City, TX 77489, United States)",
    "start": "2027-01-05T10:00:00-06:00",
@@ -29,10 +36,10 @@
    "allDay": false
   },
   {
-   "title": "JV/V Girls Basketball vs Marshall (Middle School Night)",
-   "location": "KHS; auxiliary gym; Competition Gym",
-   "start": "2027-01-05T10:00:00-06:00",
-   "end": "2027-01-05T15:00:00-06:00",
+   "title": "JV A/JV B/V Boys Soccer vs Dulles",
+   "location": "KHS",
+   "start": "2027-01-05T17:30:00-06:00",
+   "end": "2027-01-05T21:00:00-06:00",
    "allDay": false
   },
   {
@@ -48,20 +55,9 @@
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
    "allDay": false
-  },
-  {
-   "title": "JV A/JV B/V Boys Soccer vs Dulles",
-   "location": "KHS",
-   "start": "2027-01-05T17:30:00-06:00",
-   "end": "2027-01-05T21:00:00-06:00",
-   "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-23": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-24": {
    "schedule": null,
    "noSchool": true
@@ -456,6 +452,10 @@
   },
   "2027-04-01": {
    "schedule": "Enrichment",
+   "noSchool": false
+  },
+  "2027-04-02": {
+   "schedule": "Regular",
    "noSchool": false
   }
  },
