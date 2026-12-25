@@ -1,17 +1,17 @@
 {
  "events": [
   {
-   "title": "Girls Varsity Basketball @ Mansfield Tournament",
-   "location": "TBA",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "allDay": true
-  },
-  {
    "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
    "location": "Conroe HS",
    "start": "2026-12-28",
    "end": "2026-12-30",
+   "allDay": true
+  },
+  {
+   "title": "Girls Varsity Basketball @ Mansfield Tournament",
+   "location": "TBA",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
    "allDay": true
   },
   {
@@ -43,6 +43,13 @@
    "allDay": false
   },
   {
+   "title": "JV/V Girls Soccer @ Dulles HS",
+   "location": "KHS",
+   "start": "2027-01-05T17:30:00-06:00",
+   "end": "2027-01-05T21:00:00-06:00",
+   "allDay": false
+  },
+  {
    "title": "JV A/JV B/V Boys Soccer vs Dulles",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
@@ -50,18 +57,28 @@
    "allDay": false
   },
   {
-   "title": "JV/V Girls Soccer @ Dulles HS",
-   "location": "KHS",
-   "start": "2027-01-05T17:30:00-06:00",
-   "end": "2027-01-05T21:00:00-06:00",
+   "title": "Girls Soccer @ Bay City Tournament",
+   "location": "Bay City High School (400 7th St, Bay City, TX 77414, United States)",
+   "start": "2027-01-07",
+   "end": "2027-01-10",
+   "allDay": true
+  },
+  {
+   "title": "JV/Varsity Girls Soccer Bay City Tournament vs Bay City or Sweeny HS",
+   "location": "Bay City High School",
+   "start": "2027-01-07T00:00:00-06:00",
+   "end": "2027-01-07T00:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Senior Yearbook Photos",
+   "location": "KHS Library",
+   "start": "2027-01-07T09:00:00-06:00",
+   "end": "2027-01-07T18:00:00-06:00",
    "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-24": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-25": {
    "schedule": null,
    "noSchool": true
@@ -457,6 +474,10 @@
   "2027-04-02": {
    "schedule": "Regular",
    "noSchool": false
+  },
+  "2027-04-03": {
+   "schedule": null,
+   "noSchool": true
   }
  },
  "canva": {
