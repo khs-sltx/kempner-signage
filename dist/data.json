@@ -36,14 +36,14 @@
    "allDay": false
   },
   {
-   "title": "JV/V Girls Soccer @ Dulles HS",
+   "title": "JV A/JV B/V Boys Soccer vs Dulles",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
    "allDay": false
   },
   {
-   "title": "JV A/JV B/V Boys Soccer vs Dulles",
+   "title": "JV/V Girls Soccer @ Dulles HS",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
@@ -76,13 +76,37 @@
    "start": "2027-01-07T09:00:00-06:00",
    "end": "2027-01-07T18:00:00-06:00",
    "allDay": false
+  },
+  {
+   "title": "JV/Varsity Girls Soccer Bay City Tournament vs Bay City or Sweeny HS",
+   "location": "Bay City High School",
+   "start": "2027-01-08T00:00:00-06:00",
+   "end": "2027-01-08T00:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Senior Yearbook Photos",
+   "location": "KHS Library",
+   "start": "2027-01-08T09:00:00-06:00",
+   "end": "2027-01-08T18:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball @ Dulles",
+   "location": "Dulles High School (550 Dulles Ave, Sugar Land, TX 77478, United States)",
+   "start": "2027-01-08T16:30:00-06:00",
+   "end": "2027-01-08T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball vs Dulles (Family Night)",
+   "location": "auxiliary gym; Competition Gym; KHS",
+   "start": "2027-01-08T17:00:00-06:00",
+   "end": "2027-01-08T21:00:00-06:00",
+   "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-25": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-26": {
    "schedule": null,
    "noSchool": true
@@ -476,6 +500,10 @@
    "noSchool": false
   },
   "2027-04-03": {
+   "schedule": null,
+   "noSchool": true
+  },
+  "2027-04-04": {
    "schedule": null,
    "noSchool": true
   }
