@@ -104,13 +104,16 @@
    "start": "2027-01-08T17:00:00-06:00",
    "end": "2027-01-08T21:00:00-06:00",
    "allDay": false
+  },
+  {
+   "title": "JV/Varsity Girls Soccer Bay City Tournament vs Bay City or Sweeny HS",
+   "location": "Bay City High School",
+   "start": "2027-01-09T00:00:00-06:00",
+   "end": "2027-01-09T00:00:00-06:00",
+   "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-26": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-27": {
    "schedule": null,
    "noSchool": true
@@ -506,6 +509,10 @@
   "2027-04-04": {
    "schedule": null,
    "noSchool": true
+  },
+  "2027-04-05": {
+   "schedule": "Regular",
+   "noSchool": false
   }
  },
  "canva": {
