@@ -114,10 +114,6 @@
   }
  ],
  "schedules": {
-  "2026-12-27": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-28": {
    "schedule": null,
    "noSchool": true
@@ -511,6 +507,10 @@
    "noSchool": true
   },
   "2027-04-05": {
+   "schedule": "Regular",
+   "noSchool": false
+  },
+  "2027-04-06": {
    "schedule": "Regular",
    "noSchool": false
   }
