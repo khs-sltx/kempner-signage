@@ -8,13 +8,6 @@
    "allDay": true
   },
   {
-   "title": "Varsity Boys Basketball @ Conroe Christmas Classic",
-   "location": "Conroe HS",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "allDay": true
-  },
-  {
    "title": "Girls JV/V Soccer vs Wisdom",
    "location": "KHS",
    "start": "2027-01-02T10:00:00-06:00",
@@ -36,21 +29,21 @@
    "allDay": false
   },
   {
+   "title": "JV A/JV B/V Boys Soccer vs Dulles",
+   "location": "KHS",
+   "start": "2027-01-05T17:30:00-06:00",
+   "end": "2027-01-05T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/JV B/V Boys Soccer vs Dulles",
+   "location": "KHS",
+   "start": "2027-01-05T17:30:00-06:00",
+   "end": "2027-01-05T21:00:00-06:00",
+   "allDay": false
+  },
+  {
    "title": "JV/V Girls Soccer @ Dulles HS",
-   "location": "KHS",
-   "start": "2027-01-05T17:30:00-06:00",
-   "end": "2027-01-05T21:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "JV A/JV B/V Boys Soccer vs Dulles",
-   "location": "KHS",
-   "start": "2027-01-05T17:30:00-06:00",
-   "end": "2027-01-05T21:00:00-06:00",
-   "allDay": false
-  },
-  {
-   "title": "JV A/JV B/V Boys Soccer vs Dulles",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
@@ -111,13 +104,51 @@
    "start": "2027-01-09T00:00:00-06:00",
    "end": "2027-01-09T00:00:00-06:00",
    "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V Boys Basketball vs Crawford",
+   "location": "KHS",
+   "start": "2027-01-12T16:30:00-06:00",
+   "end": "2027-01-12T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Boys/Girls Varsity Swimming vs Austin",
+   "location": "Aquatic Practice Facility",
+   "start": "2027-01-12T17:00:00-06:00",
+   "end": "2027-01-12T19:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball @ Crawford",
+   "location": "Almeta Crawford High School (801 Caldwell Ranch Blvd, Rosharon, TX 77583, United States)",
+   "start": "2027-01-12T17:00:00-06:00",
+   "end": "2027-01-12T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "Girls JV/V Soccer vs Crawford",
+   "location": "KHS",
+   "start": "2027-01-12T17:30:00-06:00",
+   "end": "2027-01-12T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/B/V Boys Soccer @ Crawford",
+   "location": "Almeta Crawford High School (801 Caldwell Ranch Blvd, Rosharon, TX 77583, United States)",
+   "start": "2027-01-12T17:30:00-06:00",
+   "end": "2027-01-12T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "KPTO Meeting",
+   "location": "library",
+   "start": "2027-01-12T18:00:00-06:00",
+   "end": "2027-01-12T19:00:00-06:00",
+   "allDay": false
   }
  ],
  "schedules": {
-  "2026-12-29": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2026-12-30": {
    "schedule": null,
    "noSchool": true
@@ -511,6 +542,10 @@
    "noSchool": false
   },
   "2027-04-07": {
+   "schedule": "Enrichment",
+   "noSchool": false
+  },
+  "2027-04-08": {
    "schedule": "Enrichment",
    "noSchool": false
   }
