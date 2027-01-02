@@ -29,14 +29,14 @@
    "allDay": false
   },
   {
-   "title": "JV A/JV B/V Boys Soccer vs Dulles",
+   "title": "JV/V Girls Soccer @ Dulles HS",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
    "allDay": false
   },
   {
-   "title": "JV/V Girls Soccer @ Dulles HS",
+   "title": "JV A/JV B/V Boys Soccer vs Dulles",
    "location": "KHS",
    "start": "2027-01-05T17:30:00-06:00",
    "end": "2027-01-05T21:00:00-06:00",
@@ -120,15 +120,15 @@
    "allDay": false
   },
   {
-   "title": "JV A/B/V Boys Soccer @ Crawford",
-   "location": "Almeta Crawford High School (801 Caldwell Ranch Blvd, Rosharon, TX 77583, United States)",
+   "title": "Girls JV/V Soccer vs Crawford",
+   "location": "KHS",
    "start": "2027-01-12T17:30:00-06:00",
    "end": "2027-01-12T21:00:00-06:00",
    "allDay": false
   },
   {
-   "title": "Girls JV/V Soccer vs Crawford",
-   "location": "KHS",
+   "title": "JV A/B/V Boys Soccer @ Crawford",
+   "location": "Almeta Crawford High School (801 Caldwell Ranch Blvd, Rosharon, TX 77583, United States)",
    "start": "2027-01-12T17:30:00-06:00",
    "end": "2027-01-12T21:00:00-06:00",
    "allDay": false
@@ -146,13 +146,37 @@
    "start": "2027-01-13T18:00:00-06:00",
    "end": "2027-01-13T20:00:00-06:00",
    "allDay": false
+  },
+  {
+   "title": "Freshman A/B/JV/V @ Terry HS",
+   "location": "B F Terry High School (5500 Avenue N, Rosenberg, TX 77471, United States)",
+   "start": "2027-01-15T16:30:00-06:00",
+   "end": "2027-01-15T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV A/B/Varsity Boys Soccer vs Terry",
+   "location": "KHS",
+   "start": "2027-01-15T16:30:00-06:00",
+   "end": "2027-01-15T21:30:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "F/JV/V Girls Basketball vs Terry (Teacher Night)",
+   "location": "KHS; auxiliary gym; Competition Gym",
+   "start": "2027-01-15T17:00:00-06:00",
+   "end": "2027-01-15T21:00:00-06:00",
+   "allDay": false
+  },
+  {
+   "title": "JV/V Girls Soccer @ LC-Terry HS",
+   "location": "B F Terry High School (5500 Avenue N, Rosenberg, TX 77471, United States)",
+   "start": "2027-01-15T17:30:00-06:00",
+   "end": "2027-01-15T21:00:00-06:00",
+   "allDay": false
   }
  ],
  "schedules": {
-  "2027-01-01": {
-   "schedule": null,
-   "noSchool": true
-  },
   "2027-01-02": {
    "schedule": null,
    "noSchool": true
@@ -546,6 +570,10 @@
    "noSchool": false
   },
   "2027-04-10": {
+   "schedule": null,
+   "noSchool": true
+  },
+  "2027-04-11": {
    "schedule": null,
    "noSchool": true
   }
